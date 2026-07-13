@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="icon" href="./assets/logo.png">
+  <title>Spotify - Web Player: Music for everyone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="main-layout">
+    <div class="main-container">
+      <!-- Left Sidebar Section -->
+      <div class="sidebar">
+        <div class="nav-section card-box">
+          <div class="nav-option active-nav">
+            <i class="fa-solid fa-house"></i>
+            <a href="#">Home</a>
+          </div>
+          <div class="nav-option">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="#">Search</a>
+          </div>
+        </div>
+        
+        <div class="library-section card-box">
+          <div class="library-header">
+            <div class="lib-option">
+              <i class="fa-solid fa-lines-leaning"></i>
+              <a href="#">Your Library</a>
+            </div>
+            <div class="library-icons">
+              <i class="fa-solid fa-plus" title="Create playlist or folder"></i>
+              <i class="fa-solid fa-arrow-right" title="Show more"></i>
+            </div>
+          </div>
+          
+          <div class="library-boxes">
+            <div class="lib-box">
+              <p class="box-p1">Create your first playlist</p>
+              <p class="box-p2">It's easy, we'll help you</p>
+              <button class="badge">Create playlist</button>
+            </div>
+            <div class="lib-box">
+              <p class="box-p1">Let's find some podcasts to follow</p>
+              <p class="box-p2">We'll keep you updated on new episodes</p>
+              <button class="badge">Browse podcasts</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Content Area -->
+      <div class="main-content">
+        <!-- Top Sticky Navigation Bar -->
+        <div class="sticky-nav">
+          <div class="sticky-nav-icons">
+            <button class="nav-arrow-btn" aria-label="Go back"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="nav-arrow-btn hide" aria-label="Go forward"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+          <div class="sticky-nav-options">
+            <button class="badge nav-item hide">Explore Premium</button>
+            <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down"></i>Install app</button>
+            <button class="user-avatar-btn" aria-label="User Profile"><i class="fa-regular fa-user"></i></button>
+          </div>
+        </div>
+
+        <!-- Main Content Lists -->
+        <div class="content-section">
+          <h2>Recently Played</h2>
+          <div class="cards-container">
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card1img.jpeg" class="card-img" alt="Top 50 - Global Cover">
+                <button class="play-hover-btn" aria-label="Play Top 50 - Global"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+          </div>
+
+          <h2>Trending now near you</h2>
+          <div class="cards-container">
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card2img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card3img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card4img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card5img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card6img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card2img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card3img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card4img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card3img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card4img.jpeg" class="card-img" alt="Trending Card Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+          </div>
+
+          <h2>Featured Charts</h2>
+          <div class="cards-container">
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card5img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card6img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top Songs - India</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card1img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card5img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card6img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top Songs - India</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card1img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card5img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card6img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top Songs - India</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+            <div class="card">
+              <div class="card-img-container">
+                <img src="./assets/card1img.jpeg" class="card-img" alt="Featured Chart Cover">
+                <button class="play-hover-btn" aria-label="Play"><i class="fa-solid fa-play"></i></button>
+              </div>
+              <p class="card-title">Top 50 - Global</p>
+              <p class="card-info">Your daily updates of the most played...</p>
+            </div>
+          </div>
+          
+          <footer class="bottom-footer">
+            <p> &#169; 2026 Spotify Clone | Made by Aman Kumar | All Rights Reserved</p>
+          </footer>
+        </div>
+
+        <div class="footer-spacer"></div>
+      </div>
+    </div>
+
+    <!-- Music Player Bottom Bar -->
+    <div class="music-player">
+      <div class="album-info">
+        <img src="./assets/album_picture.jpeg" class="album-cover" alt="Daylight Album Cover">
+        <div class="track-details">
+          <a href="#" class="track-name">Daylight</a>
+          <a href="#" class="artist-name">David Kushner</a>
+        </div>
+        <button class="player-icon-btn active" aria-label="Add to Liked Songs" title="Save to Liked Songs">
+          <i class="fa-solid fa-heart liked-heart"></i>
+        </button>
+        <button class="player-icon-btn" aria-label="Picture in picture" title="Picture in picture">
+          <i class="fa-regular fa-square-plus"></i>
+        </button>
+      </div>
+
+      <div class="player-controls-container">
+        <div class="player-controls">
+          <button class="player-icon-btn" title="Enable shuffle"><i class="fa-solid fa-shuffle"></i></button>
+          <button class="player-icon-btn" title="Previous"><i class="fa-solid fa-backward-step"></i></button>
+          <button class="play-pause-btn" aria-label="Play" title="Play"><i class="fa-solid fa-play"></i></button>
+          <button class="player-icon-btn" title="Next"><i class="fa-solid fa-forward-step"></i></button>
+          <button class="player-icon-btn" title="Enable repeat"><i class="fa-solid fa-repeat"></i></button>
+        </div>
+        <div class="playback-bar">
+          <span class="current-time">1:23</span>
+          <div class="slider-container">
+            <input type="range" min="0" max="100" value="40" aria-label="Music playback progress" class="progress-bar" id="progress-bar">
+            <div class="slider-progress" style="width: 40%;"></div>
+          </div>
+          <span class="tot-time">3:33</span>
+        </div>
+      </div>
+
+      <div class="extra-controls">
+        <button class="player-icon-btn" title="Lyrics"><i class="fa-solid fa-microphone"></i></button>
+        <button class="player-icon-btn" title="Queue"><i class="fa-solid fa-list-ul"></i></button>
+        <button class="player-icon-btn" title="Connect to a device"><i class="fa-solid fa-computer-speaker"></i></button>
+        <div class="volume-container">
+          <button class="player-icon-btn" title="Mute"><i class="fa-solid fa-volume-high"></i></button>
+          <div class="slider-container volume-slider">
+            <input type="range" min="0" max="100" value="70" aria-label="Volume control" class="sound-bar" id="sound-bar">
+            <div class="slider-progress" style="width: 70%;"></div>
+          </div>
+        </div>
+        <button class="player-icon-btn" title="Open full screen"><i class="fa-solid fa-expand"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Toggle play/pause button
+      const playPauseBtn = document.querySelector(".play-pause-btn");
+      let isPlaying = false;
+      
+      const togglePlay = () => {
+        isPlaying = !isPlaying;
+        if (isPlaying) {
+          playPauseBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+          playPauseBtn.title = "Pause";
+        } else {
+          playPauseBtn.innerHTML = '<i class="fa-solid fa-play" style="margin-left: 2px;"></i>';
+          playPauseBtn.title = "Play";
+        }
+      };
+
+      playPauseBtn.addEventListener("click", togglePlay);
+
+      // Heart like button toggle
+      const heartBtn = document.querySelector(".album-info .player-icon-btn");
+      heartBtn.addEventListener("click", () => {
+        heartBtn.classList.toggle("active");
+        const icon = heartBtn.querySelector("i");
+        if (heartBtn.classList.contains("active")) {
+          icon.className = "fa-solid fa-heart liked-heart";
+        } else {
+          icon.className = "fa-regular fa-heart liked-heart";
+        }
+      });
+
+      // Handle custom slider progress bar overlays
+      const sliders = document.querySelectorAll(".slider-container");
+      sliders.forEach(container => {
+        const input = container.querySelector("input[type='range']");
+        const progress = container.querySelector(".slider-progress");
+        
+        const updateProgress = () => {
+          const val = ((input.value - input.min) / (input.max - input.min)) * 100;
+          progress.style.width = val + "%";
+        };
+        
+        input.addEventListener("input", updateProgress);
+        // Initialize
+        updateProgress();
+      });
+
+      // Make cards clickable to change current track
+      const cards = document.querySelectorAll(".card");
+      const currentCover = document.querySelector(".album-cover");
+      const currentTrackName = document.querySelector(".track-name");
+      const currentArtistName = document.querySelector(".artist-name");
+
+      cards.forEach((card) => {
+        card.addEventListener("click", (e) => {
+          // If clicked the play hover button specifically, or the card in general
+          const cardImg = card.querySelector(".card-img").src;
+          const cardTitle = card.querySelector(".card-title").textContent;
+          const cardInfo = card.querySelector(".card-info").textContent;
+
+          currentCover.src = cardImg;
+          currentTrackName.textContent = cardTitle;
+          
+          // Clean up description for the artist name
+          let artist = cardInfo.split("Your daily")[0].trim();
+          if (artist.endsWith("of the most played...") || artist.endsWith("of the...") || artist.endsWith("of teh...")) {
+            artist = "Spotify Playlist";
+          }
+          currentArtistName.textContent = artist;
+
+          // Start playing
+          isPlaying = false;
+          togglePlay();
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
